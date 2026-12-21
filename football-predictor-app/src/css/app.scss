@@ -1,0 +1,47 @@
+// Direction de design dédiée (FP-4) : ton factuel/précis, pas gamifié.
+// Fraunces (titres), IBM Plex Sans (texte courant), IBM Plex Mono (données
+// numériques) - polices chargées dans src/boot/fonts.ts.
+
+$paper: #e7eae1; // papier froid : fond de page
+$ink: #1a1d18; // encre : texte
+
+body {
+  background-color: $paper;
+  color: $ink;
+  font-family: 'IBM Plex Sans', sans-serif;
+}
+
+// Les cartes/tableaux restent sur un fond distinct (blanc) du papier
+// général : panneaux nets façon dashboard plutôt qu'un aplat uniforme.
+// Coins nets et ombres discrètes - on évite le rendu "SaaS générique"
+// (coins très arrondis, grosses ombres portées).
+.q-card {
+  background-color: #fff;
+  border-radius: 3px;
+}
+
+.q-card.q-card--bordered {
+  border-color: rgba(27, 58, 47, 0.14);
+}
+
+// Titres de section en Fraunces (serif à caractère) - appliqué globalement
+// aux classes utilitaires Quasar déjà utilisées partout dans l'app plutôt
+// que de retoucher chaque template individuellement.
+.text-h4,
+.text-h5,
+.text-h6,
+.text-subtitle1,
+.text-subtitle2 {
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+// Toutes les données numériques (scores, probabilités, cotes, xG, Brier
+// score...) : chiffres tabulaires monospace, pour un alignement en colonne
+// net et une lecture immédiate - jamais la police du texte courant.
+.font-mono {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}

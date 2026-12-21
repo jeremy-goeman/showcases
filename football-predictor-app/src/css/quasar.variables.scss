@@ -1,0 +1,22 @@
+// Direction de design dédiée (FP-4) - outil de pronostics factuel basé sur
+// Dixon-Coles, pas une app de paris grand public : palette sobre inspirée
+// des interfaces de données sportives (Opta/StatsBomb), pas du gamifié.
+//
+// - vert profond (encre pelouse) : couleur de marque principale
+// - brique mate : second accent (équipe extérieure dans la heatmap, états négatifs)
+// - ambre signal : accent value bets / alertes - jamais utilisé pour autre chose
+// - encre : texte
+// - papier froid (#E7EAE1, cf. app.scss) : fond, pas géré via une variable
+//   Quasar standard mais appliqué globalement sur body.
+
+$primary: #1b3a2f; // vert profond, encre pelouse
+$secondary: #8c4a3d; // brique mate
+$accent: #c98a2c; // ambre signal
+
+$dark: #1a1d18; // encre (texte)
+$dark-page: #14160f;
+
+$positive: #2f6b4f; // vert lisible sur fond clair, distinct du primary très sombre
+$negative: #8c4a3d; // brique mate, cohérent avec l'accent secondaire
+$info: #5b6b63; // sauge/gris-vert neutre, pas un bleu générique
+$warning: #c98a2c; // même ambre que l'accent - un seul signal d'alerte dans toute l'app

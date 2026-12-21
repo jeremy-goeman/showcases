@@ -1,0 +1,17 @@
+# Jamais dans ce dépôt : dépendances, secrets, sorties de compilation.
+node_modules/
+vendor/
+venv/
+venv.*/
+.venv/
+dist/
+build/
+coverage/
+.quasar/
+.gradle/
+.idea/
+.vscode/
+.env
+.env.*
+*.log
+local.properties

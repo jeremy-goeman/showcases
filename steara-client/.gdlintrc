@@ -1,0 +1,12 @@
+# Configuration de gdlint (audit qualité, 03/11/2026).
+# Règles désactivées : purement stylistiques pour ce projet, qui écrit volontairement de longs commentaires de règle et regroupe ses constantes/variables par sujet.
+#  - max-line-length (2507 occurrences) et class-definitions-order (574) : style, aucun défaut réel.
+#  - max-public-methods / max-file-lines : indicateurs de taille (GameWorld, Hud, ShopPanel) suivis dans docs/audits/QUALITE-findings.md, pas des erreurs de code.
+# Les autres règles (arguments inutilisés, charges dupliquées, noms de fonctions, espaces en fin de ligne, retours multiples) restent actives.
+disable:
+- max-line-length
+- class-definitions-order
+- max-public-methods
+- max-file-lines
+# Garde-fous à plusieurs sorties (clic, touche, traduction d'une raison d'erreur) : le défaut de 6 retours est trop strict pour ces fonctions-là.
+max-returns: 12

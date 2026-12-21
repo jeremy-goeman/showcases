@@ -1,0 +1,15 @@
+{
+  "name": "steara-server-showcase",
+  "private": true,
+  "description": "Extraits du serveur de Steara (modules purs et leurs tests)",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  }
+}
